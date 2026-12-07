@@ -1,0 +1,4 @@
+#include "resource.h"
+
+IDI_APP_ICON ICON "../assets/BatmanAcArPatcherIcon.ico"
+IDR_LOGO_PNG RCDATA "../assets/BatmanAcArPatcherLogo.png"
